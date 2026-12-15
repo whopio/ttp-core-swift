@@ -20,8 +20,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "WhopTTPCoreFramework",
-            url: "https://github.com/whopio/ttp-core-swift/releases/download/1.2.0/WhopTTPCore.xcframework.zip",
-            checksum: "c925b2909779d1d7deb7828752178d558920831d69fa989c5aac575e48b7bc17"
+            url: "https://github.com/whopio/ttp-core-swift/releases/download/1.3.1/WhopTTPCore.xcframework.zip",
+            checksum: "62ff796de03526e866d70c937b866539b18e2d3893b7e5074938f1f0261fe7c7"
         ),
     ],
     swiftLanguageModes: [.v5]
